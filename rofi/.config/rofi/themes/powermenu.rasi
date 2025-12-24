@@ -1,0 +1,68 @@
+* {
+    /* --- PALETA SKULL & FIRE --- */
+    bg-col:  #1a1b26;
+    border-col: #ff9e64; /* Naranja Fuego */
+    blue: #7aa2f7;       /* Azul Cráneo */
+    fg-col: #c0caf5;     /* Blanco Hueso */
+    selected-col: #1a1b26; /* Texto oscuro para contraste */
+
+    font: "JetBrainsMono Nerd Font 12";
+}
+
+window {
+    height: 300px;       /* Altura ajustada para 5 opciones */
+    width: 280px;        /* Estrecho y compacto */
+    border: 2px;
+    border-color: @border-col;
+    background-color: @bg-col;
+    border-radius: 0px;
+}
+
+mainbox {
+    background-color: @bg-col;
+    children: [inputbar, listview];
+}
+
+inputbar {
+    children: [prompt];
+    background-color: @bg-col;
+    padding: 10px;
+}
+
+prompt {
+    background-color: @blue;
+    padding: 6px;
+    text-color: @bg-col;
+    border-radius: 4px;
+    margin: 0px;
+    horizontal-align: 0.5; /* Texto centrado */
+    width: 100%;
+}
+
+listview {
+    border: 0px;
+    padding: 10px;
+    margin: 0px;
+    columns: 1;
+    lines: 5; /* 5 opciones */
+    background-color: @bg-col;
+}
+
+element {
+    padding: 8px;
+    background-color: @bg-col;
+    text-color: @fg-col;
+    border-radius: 3px;
+}
+
+element-text {
+    background-color: inherit;
+    text-color: inherit;
+    horizontal-align: 0; /* Texto de opciones centrado */
+}
+
+/* Selección: Azul Cráneo con texto oscuro */
+element selected {
+    background-color:  @blue;
+    text-color: @selected-col;
+}
